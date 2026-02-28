@@ -1,0 +1,14 @@
+Introduction to Cloud Computing and DevOps
+
+Cloud computing is the delivery of computing services like servers, storage, and software over the internet. It allows organizations to scale resources easily and reduce infrastructure costs.
+
+Cloud service models:
+IaaS - Infrastructure provided virtually
+PaaS - Platform to develop applications
+SaaS - Ready to use software online
+
+DevOps combines development and operations teams to improve collaboration and automate software delivery.
+
+DevOps lifecycle includes planning, coding, building, testing, deploying, and monitoring.
+
+Traditional development is slower and separated, while DevOps is fast, automated, and collaborative.
